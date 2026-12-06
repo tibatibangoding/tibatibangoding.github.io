@@ -37,11 +37,11 @@ const categories = [...new Set(projects.map((project) => project.data.category).
     <main class="relative w-full overflow-hidden pt-32 pb-24">
       <!-- Glow Accents -->
       <div
-        class="pointer-events-none absolute top-10 left-1/4 h-[400px] w-[400px] rounded-full bg-blue-600/5 blur-[120px]"
+        class="pointer-events-none absolute top-10 left-1/4 h-100 w-100 rounded-full bg-blue-600/5 blur-[120px]"
       >
       </div>
       <div
-        class="pointer-events-none absolute bottom-10 right-1/4 h-[400px] w-[400px] rounded-full bg-indigo-600/5 blur-[120px]"
+        class="pointer-events-none absolute bottom-10 right-1/4 h-100 w-100 rounded-full bg-indigo-600/5 blur-[120px]"
       >
       </div>
 
@@ -52,7 +52,7 @@ const categories = [...new Set(projects.map((project) => project.data.category).
       </div>
 
       <div
-        class="relative mx-auto max-w-[1500px] space-y-16 px-4 sm:px-6 lg:px-8"
+        class="relative mx-auto max-w-375 space-y-16 px-4 sm:px-6 lg:px-8"
       >
         <!-- Top Header Section -->
         <Top />
@@ -74,7 +74,7 @@ const categories = [...new Set(projects.map((project) => project.data.category).
                   data-description={description}
                   data-tags={formattedTags}
                   data-category={category || ""}
-                  class="group relative flex flex-col justify-between overflow-hidden rounded-[32px] border border-slate-200/80 bg-white/50 p-5 shadow-xl backdrop-blur-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-blue-500/20 hover:shadow-blue-500/5 dark:border-white/6 dark:bg-slate-900/40"
+                  class="group relative flex flex-col justify-between overflow-hidden rounded-4xl border border-slate-200/80 bg-white/50 p-5 shadow-xl backdrop-blur-xl transition-all duration-300 hover:-translate-y-1.5 hover:border-blue-500/20 hover:shadow-blue-500/5 dark:border-white/6 dark:bg-slate-900/40"
                 >
                   <!-- Glass Overlay Gradient -->
                   <div
@@ -84,7 +84,7 @@ const categories = [...new Set(projects.map((project) => project.data.category).
                   <div>
                     <!-- Image Wrapper -->
                     {image && (
-                      <div class="relative mb-6 h-[220px] overflow-hidden rounded-2xl border border-slate-200/50 shadow-inner dark:border-white/5">
+                      <div class="relative mb-6 h-55 overflow-hidden rounded-2xl border border-slate-200/50 shadow-inner dark:border-white/5">
                         <img
                           src={image}
                           alt={title}

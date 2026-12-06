@@ -9,20 +9,9 @@ const { categories } = Astro.props;
 <div class="space-y-8">
   <!-- Search Input Wrapper -->
   <div class="relative mx-auto max-w-5xl">
-    <div
-      class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-4 text-slate-400 dark:text-slate-500"
-    >
-      <svg
-        class="h-5 w-5"
-        fill="none"
-        viewBox="0 0 24 24"
-        stroke="currentColor"
-        stroke-width="2.5"
-      >
-        <path
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+    <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-4 text-slate-400 dark:text-slate-500">
+      <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
       </svg>
     </div>
     <input
@@ -35,17 +24,12 @@ const { categories } = Astro.props;
 
   <!-- Category Pills Filter -->
   <div class="flex flex-wrap items-center justify-center gap-2">
-    <button
-      data-category="all"
-      class="category-btn rounded-xl border border-blue-500 bg-blue-600 px-4 py-2 text-xs font-bold text-white shadow-md transition-all duration-300 cursor-pointer"
-    >
-      Semua Proyek
-    </button>
+    <button data-category="all" class="category-btn cursor-pointer rounded-xl border border-blue-500 bg-blue-600 px-4 py-2 text-xs font-bold text-white shadow-md transition-all duration-300"> Semua Proyek </button>
     {
       categories.map((category) => (
         <button
           data-category={category}
-          class="category-btn rounded-xl border border-slate-200/80 bg-white/50 px-4 py-2 text-xs font-bold text-slate-600 transition-all duration-300 hover:-translate-y-0.5 hover:border-slate-300 dark:border-white/5 dark:bg-slate-900/40 dark:text-slate-400 dark:hover:border-white/10 dark:hover:text-slate-300 cursor-pointer"
+          class="category-btn cursor-pointer rounded-xl border border-slate-200/80 bg-white/50 px-4 py-2 text-xs font-bold text-slate-600 transition-all duration-300 hover:-translate-y-0.5 hover:border-slate-300 dark:border-white/5 dark:bg-slate-900/40 dark:text-slate-400 dark:hover:border-white/10 dark:hover:text-slate-300"
         >
           {category}
         </button>
@@ -56,9 +40,7 @@ const { categories } = Astro.props;
 
 <script>
   function initSearch() {
-    const searchInput = document.getElementById(
-      "project-search",
-    ) as HTMLInputElement | null;
+    const searchInput = document.getElementById("project-search") as HTMLInputElement | null;
     const categoryButtons = document.querySelectorAll(".category-btn");
     const projectCards = document.querySelectorAll("[data-project-card]");
 
@@ -72,12 +54,8 @@ const { categories } = Astro.props;
         const tags = card.getAttribute("data-tags")?.toLowerCase() || "";
         const category = card.getAttribute("data-category")?.toLowerCase() || "";
 
-        const matchesSearch =
-          title.includes(currentSearch) ||
-          desc.includes(currentSearch) ||
-          tags.includes(currentSearch);
-        const matchesCategory =
-          currentCategory === "all" || category === currentCategory;
+        const matchesSearch = title.includes(currentSearch) || desc.includes(currentSearch) || tags.includes(currentSearch);
+        const matchesCategory = currentCategory === "all" || category === currentCategory;
 
         if (matchesSearch && matchesCategory) {
           (card as HTMLElement).style.display = "";
@@ -97,39 +75,14 @@ const { categories } = Astro.props;
     categoryButtons.forEach((btn) => {
       btn.addEventListener("click", () => {
         categoryButtons.forEach((b) => {
-          b.classList.remove(
-            "bg-blue-600",
-            "text-white",
-            "border-blue-500",
-            "shadow-md",
-          );
-          b.classList.add(
-            "border-slate-200/80",
-            "bg-white/50",
-            "text-slate-600",
-            "dark:border-white/5",
-            "dark:bg-slate-900/40",
-            "dark:text-slate-400",
-          );
+          b.classList.remove("bg-blue-600", "text-white", "border-blue-500", "shadow-md");
+          b.classList.add("border-slate-200/80", "bg-white/50", "text-slate-600", "dark:border-white/5", "dark:bg-slate-900/40", "dark:text-slate-400");
         });
 
-        btn.classList.add(
-          "bg-blue-600",
-          "text-white",
-          "border-blue-500",
-          "shadow-md",
-        );
-        btn.classList.remove(
-          "border-slate-200/80",
-          "bg-white/50",
-          "text-slate-600",
-          "dark:border-white/5",
-          "dark:bg-slate-900/40",
-          "dark:text-slate-400",
-        );
+        btn.classList.add("bg-blue-600", "text-white", "border-blue-500", "shadow-md");
+        btn.classList.remove("border-slate-200/80", "bg-white/50", "text-slate-600", "dark:border-white/5", "dark:bg-slate-900/40", "dark:text-slate-400");
 
-        currentCategory =
-          btn.getAttribute("data-category")?.toLowerCase() || "all";
+        currentCategory = btn.getAttribute("data-category")?.toLowerCase() || "all";
         filterProjects();
       });
     });

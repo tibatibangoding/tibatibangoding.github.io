@@ -3,8 +3,7 @@
 const techCategories = [
   {
     title: "Web & Frontend",
-    description:
-      "Antarmuka modern, interaktif, responsif, dengan optimasi performa dan SEO luar biasa.",
+    description: "Antarmuka modern, interaktif, responsif, dengan optimasi performa dan SEO luar biasa.",
     glow: "bg-blue-600/5",
     items: [
       {
@@ -89,8 +88,7 @@ const techCategories = [
   },
   {
     title: "Backend & Systems API",
-    description:
-      "Arsitektur server yang kokoh, berkinerja tinggi, aman, dan dirancang untuk skalabilitas masif.",
+    description: "Arsitektur server yang kokoh, berkinerja tinggi, aman, dan dirancang untuk skalabilitas masif.",
     glow: "bg-emerald-600/5",
     items: [
       {
@@ -121,8 +119,7 @@ const techCategories = [
   },
   {
     title: "Mobile App Development",
-    description:
-      "Pengembangan aplikasi ponsel berskala internasional dengan kinerja native yang mulus.",
+    description: "Pengembangan aplikasi ponsel berskala internasional dengan kinerja native yang mulus.",
     glow: "bg-purple-600/5",
     items: [
       {
@@ -153,8 +150,7 @@ const techCategories = [
   },
   {
     title: "Database",
-    description:
-      "Penyimpanan data yang stabil, aman, aman secara transaksional, dengan manajemen server tangguh.",
+    description: "Penyimpanan data yang stabil, aman, aman secara transaksional, dengan manajemen server tangguh.",
     glow: "bg-indigo-600/5",
     items: [
       {
@@ -179,8 +175,7 @@ const techCategories = [
   },
   {
     title: "Infrastructure, Cloud & Storage",
-    description:
-      "Penyimpanan data yang stabil, aman, aman secara transaksional, dengan manajemen server tangguh.",
+    description: "Penyimpanan data yang stabil, aman, aman secara transaksional, dengan manajemen server tangguh.",
     glow: "bg-indigo-600/5",
     items: [
       {
@@ -228,17 +223,11 @@ const techCategories = [
   {
     techCategories.map((category) => (
       <section class="relative space-y-8">
-        <div
-          class={`absolute top-0 left-0 h-80 w-80 ${category.glow} -z-10 rounded-full blur-[120px]`}
-        />
+        <div class={`absolute top-0 left-0 h-80 w-80 ${category.glow} -z-10 rounded-full blur-[120px]`} />
 
         <div class="space-y-2">
-          <h2 class="text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
-            {category.title}
-          </h2>
-          <p class="max-w-2xl text-sm leading-relaxed text-slate-600 dark:text-slate-400 sm:text-base">
-            {category.description}
-          </p>
+          <h2 class="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl dark:text-white">{category.title}</h2>
+          <p class="max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-base dark:text-slate-400">{category.description}</p>
         </div>
 
         <div class="grid grid-cols-1 gap-6 sm:gap-8 md:grid-cols-2 lg:grid-cols-3">
@@ -249,18 +238,11 @@ const techCategories = [
               <div class="absolute inset-0 bg-linear-to-br from-slate-500/5 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 dark:from-white/2" />
 
               <div class="flex items-start gap-4">
-                <div
-                  class="rounded-xl border border-slate-200/80 bg-slate-50 p-3.5 shadow-inner transition-transform duration-350 group-hover:scale-105 dark:border-white/4 dark:bg-slate-950/80"
-                  set:html={tech.icon}
-                />
+                <div class="rounded-xl border border-slate-200/80 bg-slate-50 p-3.5 shadow-inner transition-transform duration-350 group-hover:scale-105 dark:border-white/4 dark:bg-slate-950/80" set:html={tech.icon} />
 
                 <div class="flex-1 space-y-2">
-                  <h3 class="text-lg font-extrabold tracking-wide text-slate-950 transition-colors group-hover:text-blue-600 dark:text-white dark:group-hover:text-blue-400">
-                    {tech.name}
-                  </h3>
-                  <p class="text-xs leading-relaxed font-medium text-slate-600 sm:text-sm dark:text-slate-400">
-                    {tech.desc}
-                  </p>
+                  <h3 class="text-lg font-extrabold tracking-wide text-slate-950 transition-colors group-hover:text-blue-600 dark:text-white dark:group-hover:text-blue-400">{tech.name}</h3>
+                  <p class="text-xs leading-relaxed font-medium text-slate-600 sm:text-sm dark:text-slate-400">{tech.desc}</p>
                 </div>
               </div>
             </div>

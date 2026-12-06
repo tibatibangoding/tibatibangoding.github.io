@@ -3,57 +3,35 @@ import HeaderLink from "./Common/HeaderLink.astro";
 ---
 
 <header class="fixed top-6 right-0 left-0 z-50 flex justify-center px-3 sm:px-4">
-  <div
-    class="glassNavbar flex w-full max-w-[1500px] items-center justify-between px-4 sm:px-6 py-2.5 sm:py-3"
-  >
+  <div class="glassNavbar flex w-full max-w-375 items-center justify-between px-4 py-2.5 sm:px-6 sm:py-3">
     <!-- Logo Section -->
     <div class="flex items-center gap-3">
-      <a href="/" class="group flex w-[100px] items-center gap-3">
+      <a href="/" class="group flex w-25 items-center gap-3">
         <!-- Dark Mode Logo -->
-        <img
-          src="/assets/img/logo-no-text-white.png"
-          alt="TTN Logo White"
-          class="logo-white h-14 w-full rounded-xl object-contain transition-all duration-300 group-hover:scale-105"
-        />
+        <img src="/assets/img/logo-no-text-white.png" alt="TTN Logo White" class="logo-white h-14 w-full rounded-xl object-contain transition-all duration-300 group-hover:scale-105" />
         <!-- Light Mode Logo -->
-        <img
-          src="/assets/img/logo-no-text-black.png"
-          alt="TTN Logo Black"
-          class="logo-black h-14 w-full rounded-xl object-contain transition-all duration-300 group-hover:scale-105"
-        />
+        <img src="/assets/img/logo-no-text-black.png" alt="TTN Logo Black" class="logo-black h-14 w-full rounded-xl object-contain transition-all duration-300 group-hover:scale-105" />
       </a>
     </div>
 
     <!-- Desktop Menu (glassMenu styled) -->
     <div class="hidden items-center gap-1 md:flex">
-      <HeaderLink
-        href="/"
-        class="rounded-full px-5 py-2 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-slate-100 hover:text-slate-900 dark:text-gray-300 dark:hover:bg-white/5 dark:hover:text-white"
+      <HeaderLink href="/" class="rounded-full px-5 py-2 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-slate-100 hover:text-slate-900 dark:text-gray-300 dark:hover:bg-white/5 dark:hover:text-white"
         >Beranda</HeaderLink
       >
-      <HeaderLink
-        href="/about"
-        class="rounded-full px-5 py-2 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-slate-100 hover:text-slate-900 dark:text-gray-300 dark:hover:bg-white/5 dark:hover:text-white"
+      <HeaderLink href="/about" class="rounded-full px-5 py-2 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-slate-100 hover:text-slate-900 dark:text-gray-300 dark:hover:bg-white/5 dark:hover:text-white"
         >Tentang</HeaderLink
       >
-      <HeaderLink
-        href="/services"
-        class="rounded-full px-5 py-2 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-slate-100 hover:text-slate-900 dark:text-gray-300 dark:hover:bg-white/5 dark:hover:text-white"
+      <HeaderLink href="/services" class="rounded-full px-5 py-2 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-slate-100 hover:text-slate-900 dark:text-gray-300 dark:hover:bg-white/5 dark:hover:text-white"
         >Layanan</HeaderLink
       >
-      <HeaderLink
-        href="/technologies"
-        class="rounded-full px-5 py-2 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-slate-100 hover:text-slate-900 dark:text-gray-300 dark:hover:bg-white/5 dark:hover:text-white"
+      <HeaderLink href="/technologies" class="rounded-full px-5 py-2 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-slate-100 hover:text-slate-900 dark:text-gray-300 dark:hover:bg-white/5 dark:hover:text-white"
         >Teknologi</HeaderLink
       >
-      <HeaderLink
-        href="/projects"
-        class="rounded-full px-5 py-2 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-slate-100 hover:text-slate-900 dark:text-gray-300 dark:hover:bg-white/5 dark:hover:text-white"
+      <HeaderLink href="/projects" class="rounded-full px-5 py-2 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-slate-100 hover:text-slate-900 dark:text-gray-300 dark:hover:bg-white/5 dark:hover:text-white"
         >Proyek</HeaderLink
       >
-      <HeaderLink
-        href="/contact"
-        class="rounded-full px-5 py-2 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-slate-100 hover:text-slate-900 dark:text-gray-300 dark:hover:bg-white/5 dark:hover:text-white"
+      <HeaderLink href="/contact" class="rounded-full px-5 py-2 text-sm font-medium text-slate-600 transition-all duration-200 hover:bg-slate-100 hover:text-slate-900 dark:text-gray-300 dark:hover:bg-white/5 dark:hover:text-white"
         >Kontak</HeaderLink
       >
     </div>
@@ -61,126 +39,41 @@ import HeaderLink from "./Common/HeaderLink.astro";
     <!-- Buttons -->
     <div class="flex items-center gap-2">
       <!-- Dark/Light Theme Toggle (styled like glassBtn) -->
-      <button
-        id="theme-toggle"
-        type="button"
-        class="glassBtn flex cursor-pointer items-center justify-center rounded-full p-2 text-orange-400 transition-all duration-300 dark:text-white"
-        aria-label="Toggle Theme"
-      >
+      <button id="theme-toggle" type="button" class="glassBtn flex cursor-pointer items-center justify-center rounded-full p-2 text-orange-400 transition-all duration-300 dark:text-white" aria-label="Toggle Theme">
         <!-- Sun Icon -->
-        <svg
-          id="sun-icon"
-          class="h-5 w-5 transition-transform duration-300 hover:rotate-45"
-          fill="none"
-          viewBox="0 0 24 24"
-          stroke="currentColor"
-          stroke-width="2"
-        >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z"
-          ></path>
+        <svg id="sun-icon" class="h-5 w-5 transition-transform duration-300 hover:rotate-45" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z"></path>
         </svg>
         <!-- Moon Icon -->
-        <svg
-          id="moon-icon"
-          class="hidden h-5 w-5 transition-transform duration-300 hover:-rotate-12"
-          fill="none"
-          viewBox="0 0 24 24"
-          stroke="currentColor"
-          stroke-width="2"
-        >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"
-          ></path>
+        <svg id="moon-icon" class="hidden h-5 w-5 transition-transform duration-300 hover:-rotate-12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
         </svg>
       </button>
 
       <!-- Mobile hamburger toggle button -->
-      <button
-        id="mobile-menu-toggle"
-        class="p-2 text-slate-800 transition-colors hover:text-slate-950 md:hidden dark:text-gray-400 dark:hover:text-white"
-        aria-label="Toggle Menu"
-      >
-        <svg
-          class="h-6 w-6"
-          fill="none"
-          stroke="currentColor"
-          viewBox="0 0 24 24"
-        >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="2"
-            d="M4 6h16M4 12h16M4 18h16"></path>
+      <button id="mobile-menu-toggle" class="p-2 text-slate-800 transition-colors hover:text-slate-950 md:hidden dark:text-gray-400 dark:hover:text-white" aria-label="Toggle Menu">
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
         </svg>
       </button>
     </div>
   </div>
 
   <!-- Mobile Menu Overlay -->
-  <div
-    id="mobile-menu"
-    class="dark:bg-dark-900/98 fixed inset-0 z-50 hidden flex-col items-center justify-center gap-8 bg-white/98 backdrop-blur-lg transition-colors duration-300 md:hidden"
-  >
-    <button
-      id="mobile-menu-close"
-      class="absolute top-8 right-8 p-2 text-slate-800 transition-colors hover:text-slate-950 dark:text-gray-400 dark:hover:text-white"
-      aria-label="Close Menu"
-    >
-      <svg
-        class="h-8 w-8"
-        fill="none"
-        stroke="currentColor"
-        viewBox="0 0 24 24"
-      >
-        <path
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          stroke-width="2"
-          d="M6 18L18 6M6 6l12 12"></path>
+  <div id="mobile-menu" class="dark:bg-dark-900/98 fixed inset-0 z-50 hidden flex-col items-center justify-center gap-8 bg-white/98 backdrop-blur-lg transition-colors duration-300 md:hidden">
+    <button id="mobile-menu-close" class="absolute top-8 right-8 p-2 text-slate-800 transition-colors hover:text-slate-950 dark:text-gray-400 dark:hover:text-white" aria-label="Close Menu">
+      <svg class="h-8 w-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
       </svg>
     </button>
 
-    <div
-      class="flex flex-col items-center gap-6 text-xl font-medium tracking-wide"
-    >
-      <a
-        href="/"
-        class="text-slate-600 transition-colors hover:text-slate-900 dark:text-gray-300 dark:hover:text-white"
-        >Beranda</a
-      >
-      <a
-        href="/about"
-        class="text-slate-600 transition-colors hover:text-slate-900 dark:text-gray-300 dark:hover:text-white"
-        >Tentang</a
-      >
-      <a
-        href="/services"
-        class="text-slate-600 transition-colors hover:text-slate-900 dark:text-gray-300 dark:hover:text-white"
-      >
-        Layanan
-      </a>
-      <a
-        href="/technologies"
-        class="text-slate-600 transition-colors hover:text-slate-900 dark:text-gray-300 dark:hover:text-white"
-      >
-        Teknologi
-      </a>
-      <a
-        href="/projects"
-        class="text-slate-600 transition-colors hover:text-slate-900 dark:text-gray-300 dark:hover:text-white"
-      >
-        Proyek
-      </a>
-      <a
-        href="/contact"
-        class="text-slate-600 transition-colors hover:text-slate-900 dark:text-gray-300 dark:hover:text-white"
-        >Kontak</a
-      >
+    <div class="flex flex-col items-center gap-6 text-xl font-medium tracking-wide">
+      <a href="/" class="text-slate-600 transition-colors hover:text-slate-900 dark:text-gray-300 dark:hover:text-white">Beranda</a>
+      <a href="/about" class="text-slate-600 transition-colors hover:text-slate-900 dark:text-gray-300 dark:hover:text-white">Tentang</a>
+      <a href="/services" class="text-slate-600 transition-colors hover:text-slate-900 dark:text-gray-300 dark:hover:text-white"> Layanan </a>
+      <a href="/technologies" class="text-slate-600 transition-colors hover:text-slate-900 dark:text-gray-300 dark:hover:text-white"> Teknologi </a>
+      <a href="/projects" class="text-slate-600 transition-colors hover:text-slate-900 dark:text-gray-300 dark:hover:text-white"> Proyek </a>
+      <a href="/contact" class="text-slate-600 transition-colors hover:text-slate-900 dark:text-gray-300 dark:hover:text-white">Kontak</a>
     </div>
   </div>
 </header>
@@ -360,10 +253,7 @@ import HeaderLink from "./Common/HeaderLink.astro";
   });
 
   // Support for browsers where DOM is already parsed
-  if (
-    document.readyState === "interactive" ||
-    document.readyState === "complete"
-  ) {
+  if (document.readyState === "interactive" || document.readyState === "complete") {
     initTheme();
     initMobileMenu();
   }

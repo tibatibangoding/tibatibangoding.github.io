@@ -14,8 +14,7 @@ const isActive = href === pathname || href === "/" + (subpath?.[0] || "");
   class:list={[
     className,
     {
-      "bg-slate-200/60 dark:bg-white/10 font-semibold text-slate-900 dark:text-white shadow-inner":
-        isActive,
+      "bg-slate-200/60 font-semibold text-slate-900 shadow-inner dark:bg-white/10 dark:text-white": isActive,
     },
   ]}
   {...props}
