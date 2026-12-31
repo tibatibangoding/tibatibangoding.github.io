@@ -10,13 +10,13 @@ type Props = CollectionEntry<"projects">["data"] & {
   headings?: { depth: number; slug: string; text: string }[];
 };
 
-const { title, description, date, image, tags, link, category, headings = [] } = Astro.props;
+const { title, meta_title, description, date, image, tags, link, category, headings = [] } = Astro.props;
 ---
 
 <!doctype html>
 <html lang="id" class="dark">
   <head>
-    <BaseHead title={title} description={description} />
+    <BaseHead title={meta_title || title} description={description} image={image} />
   </head>
   <body class="antialiased selection:bg-blue-600/30 selection:text-blue-300">
     <Header />

@@ -1,0 +1,63 @@
+---
+title: "Tiba Tiba Notch - Panel Agen AI, Musik, dan Discord"
+meta_title: "Tiba Tiba Notch - Panel Agen AI, Musik, dan Discord"
+description: "Tiba Tiba Notch adalah aplikasi desktop lintas platform untuk menanggapi agen AI, mengatur musik, dan membuka Discord tanpa berpindah jendela."
+date: 2026-12-31T05:00:00Z
+image: "/assets/projects/notch.png"
+tags: ["AI Agents", "Musik", "Discord"]
+link: "https://tibatibangoding.github.io/notch/"
+draft: false
+category: "Desktop"
+---
+
+## Tentang Proyek
+
+Tiba Tiba Notch adalah aplikasi desktop karya Tiba Tiba Ngoding yang menempatkan akses ke agen AI, musik, dan Discord dalam satu panel di bagian atas layar. Aplikasi ini ditujukan untuk pengguna yang ingin menangani tindakan singkat sambil tetap bekerja di editor, terminal, atau aplikasi lain.
+
+Kami menjadikan interaksi dengan agen AI sebagai salah satu alur utama. Saat agen membutuhkan persetujuan, Tibi, maskot interaktif aplikasi, memberi tanda dan panel menampilkan permintaan yang perlu ditanggapi.
+
+## Tantangan
+
+Saat agen AI berjalan di latar belakang, permintaan izin bisa luput dari perhatian karena muncul di jendela lain. Gangguan serupa terjadi ketika pengguna hanya ingin menjeda lagu atau melihat pesan Discord. Setiap tindakan sederhana bisa mengharuskan pengguna mencari jendela yang tepat sebelum kembali bekerja.
+
+Kebutuhan utama proyek ini meliputi:
+
+- Menampilkan permintaan agen beserta konteksnya sebelum pengguna mengizinkan atau menolak tindakan.
+- Menyediakan kontrol pemutaran untuk beberapa layanan musik dalam satu panel.
+- Memberi akses ke percakapan Discord dan meneruskan panggilan suara ke aplikasi Discord di desktop.
+- Menjaga panel tetap ringkas saat pengguna sedang fokus pada pekerjaan.
+- Menyiapkan cara integrasi yang dapat digunakan bersama oleh klien desktop di berbagai sistem operasi.
+
+## Solusi yang Kami Bangun
+
+Kami menempatkan panel di tepi atas layar agar bisa dibuka dari lokasi yang konsisten. Tab Agents, Media, dan Discord memberi ruang bagi tiap fitur untuk menampilkan kontrol yang relevan. Untuk permintaan agen, panel menampilkan tindakan yang sedang menunggu dan pilihan untuk menanggapinya. Tibi memberi petunjuk visual sebelum pengguna membuka panel.
+
+Agen AI dan ekstensi browser terhubung ke aplikasi melalui protokol lokal. Protokol bersama ini memungkinkan klien desktop di sistem operasi lain memakai cara integrasi yang sama sambil menyesuaikan panel dengan lingkungan masing-masing.
+
+### Fitur Unggulan
+
+**01. Persetujuan Agen AI**
+
+Tab Agents menampilkan permintaan dari agen seperti Claude Code atau Codex. Saat agen meminta izin menjalankan perintah, pengguna bisa membaca konteksnya lalu mengizinkan atau menolak dari panel.
+
+**02. Kontrol Pemutaran Musik**
+
+Tab Media menyediakan kontrol putar, jeda, dan ganti lagu untuk Apple Music, Spotify, dan YouTube Music. YouTube Music terhubung melalui ekstensi pendamping di browser.
+
+**03. Mini Discord**
+
+Pengguna dapat membuka percakapan Discord dan melihat pesan dari panel. Saat bergabung ke panggilan suara, aplikasi Discord di desktop menangani sambungan panggilan.
+
+**04. Tibi, Maskot Interaktif**
+
+Tibi bereaksi terhadap aktivitas di panel. Ia memberi tanda saat agen menunggu respons dan ikut bergerak saat musik diputar, sehingga perubahan status bisa terlihat tanpa membaca detail setiap saat.
+
+## Hasil Pengembangan
+
+Tiba Tiba Notch menghasilkan satu alur yang konsisten untuk tindakan singkat selama bekerja. Misalnya, ketika agen meminta izin menjalankan perintah, pengguna dapat membuka tab Agents, memeriksa perintah, dan menjawabnya sambil tetap mempertahankan editor di layar. Pola yang sama berlaku saat pengguna membuka Media untuk mengganti lagu atau Discord untuk mengecek percakapan.
+
+Windows dan Linux masuk dalam rencana pengembangan. Protokol lokal yang sudah digunakan untuk menghubungkan agen dan ekstensi browser menjadi dasar integrasi untuk kedua klien tersebut.
+
+## Penutup
+
+Tiba Tiba Notch memberi pengguna tempat yang tetap untuk menangani permintaan agen dan aktivitas pendamping selama bekerja. Pengunjung dapat mencoba demo tab Agents, Media, dan Discord di situs resmi serta melihat versi aplikasi yang tersedia.

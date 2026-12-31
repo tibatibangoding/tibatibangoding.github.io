@@ -4,3 +4,4 @@
 export const SITE_TITLE = "Tiba Tiba Ngoding";
 export const SITE_DESCRIPTION =
   "Wujudkan Aplikasi Impian Anda untuk Meningkatkan Bisnis Anda.";
+export const PROJECT_CATEGORIES = ["Web", "Android", "iOS", "Desktop"];
