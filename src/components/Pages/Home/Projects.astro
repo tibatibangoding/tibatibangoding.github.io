@@ -67,7 +67,7 @@ const categories = ["All", ...PROJECT_CATEGORIES];
                 - Card 2 & 3 (idx === 1, 2) get compact aspect-[22/10] images to stack perfectly.
                 - All other grid cards (idx >= 3) get standard large aspect-[16/10] images.
             */}
-              <div class={`relative mb-4 h-0 min-h-55 grow overflow-hidden rounded-2xl md:min-h-65 ${idx === 0 ? "aspect-16/10 lg:min-h-90" : idx === 1 || idx === 2 ? "aspect-22/10 lg:min-h-40" : "aspect-16/10 lg:min-h-60"}`}>
+              <div class={`project-cover relative mb-4 h-0 min-h-55 grow overflow-hidden rounded-2xl md:min-h-65 ${idx === 0 ? "aspect-16/10 lg:min-h-90" : idx === 1 || idx === 2 ? "aspect-22/10 lg:min-h-40" : "aspect-16/10 lg:min-h-60"}`}>
                 <img src={image} alt={title} class="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
 
                 {/* Tag Pills floating bottom left inside image */}
@@ -140,6 +140,7 @@ const categories = ["All", ...PROJECT_CATEGORIES];
   // Setup dynamic filtering
   const buttons = document.querySelectorAll(".filter-btn");
   const cards = document.querySelectorAll("#projects-grid .project-card");
+  const grid = document.getElementById("projects-grid");
   const emptyState = document.getElementById("projects-empty");
   let filterTimer: number | undefined;
 
@@ -174,6 +175,7 @@ const categories = ["All", ...PROJECT_CATEGORIES];
       });
 
       filterTimer = window.setTimeout(() => {
+        grid?.toggleAttribute("data-filtered", filterValue !== "All");
         cards.forEach((card) => {
           card.classList.toggle("hidden", !visibleCards.includes(card));
         });
@@ -201,6 +203,24 @@ const categories = ["All", ...PROJECT_CATEGORIES];
 </script>
 
 <style>
+  #projects-grid[data-filtered] .project-cover {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    flex: none;
+    aspect-ratio: 16 / 9;
+  }
+
+  #projects-grid[data-filtered] .project-card h3 {
+    font-size: 1.25rem;
+  }
+
+  @media (min-width: 640px) {
+    #projects-grid[data-filtered] .project-card h3 {
+      font-size: 1.5rem;
+    }
+  }
+
   .project-card {
     transition:
       transform 0.5s cubic-bezier(0.16, 1, 0.3, 1),
